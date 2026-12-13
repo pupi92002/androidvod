@@ -1,6 +1,6 @@
 {
   "versionCode": 10001,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/pupi92002/androidvod/releases/download/1.0.1/androidtv-vod-1.0.1.apk",
-  "changelog": "新增繁簡轉換搜尋功能"
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/pupi92002/androidvod/releases/download/1.0.2/androidtv-vod-1.0.2.apk",
+  "changelog": "新增來源 [KUBB] 與 [本地]"
 }
